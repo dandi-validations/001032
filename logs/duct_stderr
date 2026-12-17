@@ -1,0 +1,207 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-17 13:40:12,782 [    INFO] Validating 178 files
+2026-12-17 13:40:25,344 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:40:26,253 [    INFO] [1/178] sub-5-1/sub-5-1_ses-20Hz-sine-stimulation-4-5V_image.nwb: OK
+2026-12-17 13:40:26,665 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:40:26,686 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:40:26,995 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:40:27,513 [    INFO] [2/178] sub-5-1/sub-5-1_ses-2kHz-sine-stimulation-6V_image.nwb: OK
+2026-12-17 13:40:27,611 [    INFO] [3/178] sub-5-1/sub-5-1_ses-20Hz-sine-stimulation-5V_image.nwb: OK
+2026-12-17 13:40:27,718 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:40:27,733 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:40:27,743 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:40:27,838 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:40:27,983 [    INFO] [4/178] sub-5-1/sub-5-1_ses-2kHz-sine-stimulation-7-5V_image.nwb: OK
+2026-12-17 13:40:28,658 [    INFO] [5/178] sub-5-1/sub-5-1_ses-2kHz-spindle-stimulation-7V_image.nwb: OK
+2026-12-17 13:40:28,690 [    INFO] [6/178] sub-5-1/sub-5-1_ses-2kHz-sine-stimulation-6-5V_image.nwb: OK
+2026-12-17 13:40:28,747 [    INFO] [7/178] sub-5-1/sub-5-1_ses-2kHz-spindle-stimulation-7-5V_obj-wba9mn_image.nwb: OK
+2026-12-17 13:40:28,782 [    INFO] [8/178] sub-5-1/sub-5-1_ses-2kHz-spindle-stimulation-8V_image.nwb: OK
+2026-12-17 13:40:29,268 [    INFO] [9/178] sub-5-1/sub-5-1_ses-2kHz-sine-stimulation-5V_image.nwb: OK
+2026-12-17 13:40:30,455 [    INFO] [10/178] sub-5-1/sub-5-1_ses-2kHz-spindle-stimulation-7-5V_obj-1unz7su_image.nwb: OK
+2026-12-17 13:40:30,971 [    INFO] [11/178] sub-5-1/sub-5-1_ses-2kHz-sine-stimulation-8V_obj-1e87qna_image.nwb: OK
+2026-12-17 13:40:31,180 [    INFO] [12/178] sub-5-1/sub-5-1_ses-2kHz-spindle-stimulation-5V_image.nwb: OK
+2026-12-17 13:40:31,752 [    INFO] [13/178] sub-5-1/sub-5-1_ses-2kHz-sine-stimulation-8V_obj-1hbhtj0_image.nwb: OK
+2026-12-17 13:40:32,164 [    INFO] [14/178] sub-5-1/sub-5-1_ses-2kHz-spindle-stimulation-6V_image.nwb: OK
+2026-12-17 13:40:32,488 [    INFO] [15/178] sub-5-1/sub-5-1_ses-2kHz-sine-stimulation-7V_image.nwb: OK
+2026-12-17 13:40:32,657 [    INFO] [16/178] sub-8-1/sub-8-1_ses-2kHz-spindle-stimulation-5-5V_image.nwb: OK
+2026-12-17 13:40:32,658 [    INFO] [17/178] sub-8-1/sub-8-1_ses-2kHz-spindle-stimulation-6V_image.nwb: OK
+2026-12-17 13:40:33,670 [    INFO] [18/178] sub-8-1/sub-8-1_ses-2kHz-spindle-stimulation-4V_image.nwb: OK
+2026-12-17 13:40:34,331 [    INFO] [19/178] sub-8-1/sub-8-1_ses-2kHz-spindle-stimulation-5V_image.nwb: OK
+2026-12-17 13:40:34,419 [    INFO] [20/178] sub-1-1/sub-1-1_ses-20Hz-sine-stimulation-3V_image.nwb: OK
+2026-12-17 13:40:35,039 [    INFO] [21/178] sub-1-1/sub-1-1_ses-2kHz-spindle-stimulation-8V_image.nwb: OK
+2026-12-17 13:40:35,193 [    INFO] [22/178] sub-1-1/sub-1-1_ses-20Hz-sine-stimulation-6V_image.nwb: OK
+2026-12-17 13:40:35,806 [    INFO] [23/178] sub-1-1/sub-1-1_ses-20Hz-sine-stimulation-8V_obj-1l0jcim_image.nwb: OK
+2026-12-17 13:40:36,067 [    INFO] [24/178] sub-1-1/sub-1-1_ses-20Hz-sine-stimulation-7-5V_image.nwb: OK
+2026-12-17 13:40:36,132 [    INFO] [25/178] sub-1-1/sub-1-1_ses-20Hz-sine-stimulation-8V_obj-1vk33t_image.nwb: OK
+2026-12-17 13:40:37,004 [    INFO] [26/178] sub-1-1/sub-1-1_ses-20Hz-sine-stimulation-7V_image.nwb: OK
+2026-12-17 13:40:37,540 [    INFO] [27/178] sub-1-1/sub-1-1_ses-20Hz-sine-stimulation-5V_image.nwb: OK
+2026-12-17 13:40:37,600 [    INFO] [28/178] sub-1-1/sub-1-1_ses-20Hz-sine-stimulation-4V_image.nwb: OK
+2026-12-17 13:40:38,336 [    INFO] [29/178] sub-2-1/sub-2-1_ses-2kHz-spindle-stimulation-10V_obj-1nlwr30_image.nwb: OK
+2026-12-17 13:40:38,720 [    INFO] [30/178] sub-2-1/sub-2-1_ses-2kHz-sine-stimulation-7-5V_image.nwb: OK
+2026-12-17 13:40:38,979 [    INFO] [31/178] sub-2-1/sub-2-1_ses-2kHz-spindle-stimulation-10V_obj-12jfjiq_image.nwb: OK
+2026-12-17 13:40:39,306 [    INFO] [32/178] sub-2-1/sub-2-1_ses-2kHz-sine-stimulation-9-5V_image.nwb: OK
+2026-12-17 13:40:39,455 [    INFO] [33/178] sub-2-1/sub-2-1_ses-2kHz-sine-stimulation-8V_obj-ynjr3s_image.nwb: OK
+2026-12-17 13:40:40,259 [    INFO] [34/178] sub-2-1/sub-2-1_ses-2kHz-spindle-stimulation-8V_obj-1reurlq_image.nwb: OK
+2026-12-17 13:40:40,867 [    INFO] [35/178] sub-2-1/sub-2-1_ses-2kHz-sine-stimulation-7V_image.nwb: OK
+2026-12-17 13:40:41,203 [    INFO] [36/178] sub-2-1/sub-2-1_ses-2kHz-sine-stimulation-10V_obj-1k91fps_image.nwb: OK
+2026-12-17 13:40:41,713 [    INFO] [37/178] sub-2-1/sub-2-1_ses-20Hz-sine-stimulation-8V_obj-kzqkfx_image.nwb: OK
+2026-12-17 13:40:42,089 [    INFO] [38/178] sub-2-1/sub-2-1_ses-2kHz-spindle-stimulation-8V_obj-1a4txwj_image.nwb: OK
+2026-12-17 13:40:42,312 [    INFO] [39/178] sub-2-1/sub-2-1_ses-2kHz-spindle-stimulation-9V_image.nwb: OK
+2026-12-17 13:40:42,783 [    INFO] [40/178] sub-2-1/sub-2-1_ses-2kHz-sine-stimulation-8-5V_image.nwb: OK
+2026-12-17 13:40:42,914 [    INFO] [41/178] sub-2-1/sub-2-1_ses-2kHz-spindle-stimulation-11V_image.nwb: OK
+2026-12-17 13:40:43,608 [    INFO] [42/178] sub-2-1/sub-2-1_ses-2kHz-spindle-stimulation-8V_obj-mpgt8p_image.nwb: OK
+2026-12-17 13:40:44,288 [    INFO] [43/178] sub-2-1/sub-2-1_ses-2kHz-sine-stimulation-8V_obj-io731q_image.nwb: OK
+2026-12-17 13:40:44,733 [    INFO] [44/178] sub-2-1/sub-2-1_ses-2kHz-sine-stimulation-10V_obj-5zxxie_image.nwb: OK
+2026-12-17 13:40:45,063 [    INFO] [45/178] sub-2-1/sub-2-1_ses-2kHz-sine-stimulation-9V_image.nwb: OK
+2026-12-17 13:40:45,439 [    INFO] [46/178] sub-2-1/sub-2-1_ses-2kHz-spindle-stimulation-8V_obj-1ay41au_image.nwb: OK
+2026-12-17 13:40:45,674 [    INFO] [47/178] sub-2-1/sub-2-1_ses-20Hz-sine-stimulation-8V_obj-1hkecb5_image.nwb: OK
+2026-12-17 13:40:46,118 [    INFO] [48/178] sub-14-1/sub-14-1_ses-2kHz-sine-stimulation-2-5V_image.nwb: OK
+2026-12-17 13:40:46,298 [    INFO] [49/178] sub-14-1/sub-14-1_ses-20kHz-sine-stimulation-13V_image.nwb: OK
+2026-12-17 13:40:46,958 [    INFO] [50/178] sub-14-1/sub-14-1_ses-20kHz-sine-stimulation-8V_obj-10b8d9l_image.nwb: OK
+2026-12-17 13:40:47,721 [    INFO] [51/178] sub-14-1/sub-14-1_ses-20kHz-sine-stimulation-10V_obj-qlvkb1_image.nwb: OK
+2026-12-17 13:40:48,139 [    INFO] [52/178] sub-14-1/sub-14-1_ses-20kHz-sine-stimulation-11V_obj-10cr3mm_image.nwb: OK
+2026-12-17 13:40:48,416 [    INFO] [53/178] sub-14-1/sub-14-1_ses-20kHz-sine-stimulation-8V_obj-1pu83q5_image.nwb: OK
+2026-12-17 13:40:48,802 [    INFO] [54/178] sub-14-1/sub-14-1_ses-20kHz-sine-stimulation-12V_image.nwb: OK
+2026-12-17 13:40:49,201 [    INFO] [55/178] sub-14-1/sub-14-1_ses-20kHz-sine-stimulation-9V_image.nwb: OK
+2026-12-17 13:40:49,546 [    INFO] [56/178] sub-14-1/sub-14-1_ses-20kHz-sine-stimulation-10V_obj-2xp7qi_image.nwb: OK
+2026-12-17 13:40:49,747 [    INFO] [57/178] sub-14-1/sub-14-1_ses-2kHz-sine-stimulation-4V_obj-1yzyyye_image.nwb: OK
+2026-12-17 13:40:50,319 [    INFO] [58/178] sub-14-1/sub-14-1_ses-20kHz-sine-stimulation-14V_image.nwb: OK
+2026-12-17 13:40:51,069 [    INFO] [59/178] sub-14-1/sub-14-1_ses-2kHz-sine-stimulation-3V_obj-os72rt_image.nwb: OK
+2026-12-17 13:40:51,527 [    INFO] [60/178] sub-14-1/sub-14-1_ses-2kHz-sine-stimulation-4V_obj-z962zp_image.nwb: OK
+2026-12-17 13:40:51,701 [    INFO] [61/178] sub-14-1/sub-14-1_ses-20kHz-sine-stimulation-11V_obj-1yp3v8t_image.nwb: OK
+2026-12-17 13:40:52,102 [    INFO] [62/178] sub-14-1/sub-14-1_ses-2kHz-sine-stimulation-3V_obj-d26gd5_image.nwb: OK
+2026-12-17 13:40:52,337 [    INFO] [63/178] sub-12-1/sub-12-1_ses-2kHz-sine-stimulation-10V_obj-loi1nw_image.nwb: OK
+2026-12-17 13:40:52,740 [    INFO] [64/178] sub-12-1/sub-12-1_ses-2kHz-sine-stimulation-4V_obj-wtsetp_image.nwb: OK
+2026-12-17 13:40:52,938 [    INFO] [65/178] sub-12-1/sub-12-1_ses-2kHz-sine-stimulation-9V_image.nwb: OK
+2026-12-17 13:40:53,510 [    INFO] [66/178] sub-12-1/sub-12-1_ses-2kHz-sine-stimulation-4V_obj-brd0j9_image.nwb: OK
+2026-12-17 13:40:54,242 [    INFO] [67/178] sub-12-1/sub-12-1_ses-2kHz-sine-stimulation-8V_image.nwb: OK
+2026-12-17 13:40:54,797 [    INFO] [68/178] sub-12-1/sub-12-1_ses-2kHz-sine-stimulation-10V_obj-10h12du_image.nwb: OK
+2026-12-17 13:40:54,972 [    INFO] [69/178] sub-12-1/sub-12-1_ses-2kHz-sine-stimulation-15V_image.nwb: OK
+2026-12-17 13:40:55,275 [    INFO] [70/178] sub-3-1/sub-3-1_ses-2kHz-spindle-stimulation-6V_image.nwb: OK
+2026-12-17 13:40:55,572 [    INFO] [71/178] sub-3-1/sub-3-1_ses-2kHz-sine-stimulation-5-7V_obj-178y2aw_image.nwb: OK
+2026-12-17 13:40:56,001 [    INFO] [72/178] sub-3-1/sub-3-1_ses-2kHz-sine-stimulation-5-7V_obj-1oeymo2_image.nwb: OK
+2026-12-17 13:40:56,193 [    INFO] [73/178] sub-3-1/sub-3-1_ses-2kHz-sine-stimulation-7V_image.nwb: OK
+2026-12-17 13:40:56,726 [    INFO] [74/178] sub-3-1/sub-3-1_ses-20Hz-sine-stimulation-5V_image.nwb: OK
+2026-12-17 13:40:57,769 [    INFO] [75/178] sub-3-1/sub-3-1_ses-2kHz-sine-stimulation-5-7V_obj-1pwt854_image.nwb: OK
+2026-12-17 13:40:58,412 [    INFO] [76/178] sub-3-1/sub-3-1_ses-2kHz-spindle-stimulation-7V_image.nwb: OK
+2026-12-17 13:40:58,482 [    INFO] [77/178] sub-3-1/sub-3-1_ses-20Hz-sine-stimulation-6V_obj-1dao0x9_image.nwb: OK
+2026-12-17 13:40:58,750 [    INFO] [78/178] sub-3-1/sub-3-1_ses-20Hz-sine-stimulation-6V_obj-jls8l6_image.nwb: OK
+2026-12-17 13:40:58,913 [    INFO] [79/178] sub-3-1/sub-3-1_ses-2kHz-spindle-stimulation-7-5V_image.nwb: OK
+2026-12-17 13:40:59,260 [    INFO] [80/178] sub-3-1/sub-3-1_ses-2kHz-sine-stimulation-6-5V_image.nwb: OK
+2026-12-17 13:40:59,672 [    INFO] [81/178] sub-3-1/sub-3-1_ses-20Hz-sine-stimulation-5-5V_image.nwb: OK
+2026-12-17 13:41:00,122 [    INFO] [82/178] sub-3-1/sub-3-1_ses-2kHz-sine-stimulation-5-5V_image.nwb: OK
+2026-12-17 13:41:01,047 [    INFO] [83/178] sub-3-1/sub-3-1_ses-2kHz-sine-stimulation-7-5V_image.nwb: OK
+2026-12-17 13:41:01,544 [    INFO] [84/178] sub-3-1/sub-3-1_ses-2kHz-sine-stimulation-6V_image.nwb: OK
+2026-12-17 13:41:01,700 [    INFO] [85/178] sub-3-1/sub-3-1_ses-2kHz-sine-stimulation-5-7V_obj-511b8l_image.nwb: OK
+2026-12-17 13:41:02,036 [    INFO] [86/178] sub-3-1/sub-3-1_ses-20Hz-sine-stimulation-7V_image.nwb: OK
+2026-12-17 13:41:02,205 [    INFO] [87/178] sub-10-1/sub-10-1_ses-2kHz-spindle-stimulation-5V_obj-ray7eo_image.nwb: OK
+2026-12-17 13:41:02,511 [    INFO] [88/178] sub-10-1/sub-10-1_ses-2kHz-sine-stimulation-6V_image.nwb: OK
+2026-12-17 13:41:02,728 [    INFO] [89/178] sub-10-1/sub-10-1_ses-2kHz-spindle-stimulation-5V_obj-1ku58d7_image.nwb: OK
+2026-12-17 13:41:03,342 [    INFO] [90/178] sub-10-1/sub-10-1_ses-2kHz-sine-stimulation-4-5V_obj-10w1in9_image.nwb: OK
+2026-12-17 13:41:04,494 [    INFO] [91/178] sub-10-1/sub-10-1_ses-2kHz-sine-stimulation-6-5V_image.nwb: OK
+2026-12-17 13:41:04,862 [    INFO] [92/178] sub-10-1/sub-10-1_ses-2kHz-sine-stimulation-5-5V_image.nwb: OK
+2026-12-17 13:41:05,004 [    INFO] [93/178] sub-10-1/sub-10-1_ses-2kHz-spindle-stimulation-8V_image.nwb: OK
+2026-12-17 13:41:05,285 [    INFO] [94/178] sub-10-1/sub-10-1_ses-2kHz-spindle-stimulation-4-5V_image.nwb: OK
+2026-12-17 13:41:05,524 [    INFO] [95/178] sub-10-1/sub-10-1_ses-2kHz-sine-stimulation-7V_image.nwb: OK
+2026-12-17 13:41:05,917 [    INFO] [96/178] sub-10-1/sub-10-1_ses-2kHz-sine-stimulation-8V_image.nwb: OK
+2026-12-17 13:41:06,062 [    INFO] [97/178] sub-10-1/sub-10-1_ses-2kHz-sine-stimulation-4V_image.nwb: OK
+2026-12-17 13:41:06,732 [    INFO] [98/178] sub-10-1/sub-10-1_ses-2kHz-spindle-stimulation-6V_image.nwb: OK
+2026-12-17 13:41:07,988 [    INFO] [99/178] sub-10-1/sub-10-1_ses-2kHz-spindle-stimulation-7V_image.nwb: OK
+2026-12-17 13:41:08,248 [    INFO] [100/178] sub-10-1/sub-10-1_ses-2kHz-sine-stimulation-4-5V_obj-ga0el6_image.nwb: OK
+2026-12-17 13:41:08,784 [    INFO] [101/178] sub-10-1/sub-10-1_ses-2kHz-spindle-stimulation-5V_obj-4hzsso_image.nwb: OK
+2026-12-17 13:41:08,854 [    INFO] [102/178] sub-10-1/sub-10-1_ses-2kHz-sine-stimulation-7-5V_image.nwb: OK
+2026-12-17 13:41:09,178 [    INFO] [103/178] sub-10-1/sub-10-1_ses-2kHz-sine-stimulation-5V_image.nwb: OK
+2026-12-17 13:41:09,325 [    INFO] [104/178] sub-7-1/sub-7-1_ses-2kHz-sine-stimulation-4-5V_obj-5qufpi_image.nwb: OK
+2026-12-17 13:41:09,526 [    INFO] [105/178] sub-7-1/sub-7-1_ses-2kHz-spindle-stimulation-5V_image.nwb: OK
+2026-12-17 13:41:10,049 [    INFO] [106/178] sub-7-1/sub-7-1_ses-2kHz-sine-stimulation-6V_image.nwb: OK
+2026-12-17 13:41:11,325 [    INFO] [107/178] sub-7-1/sub-7-1_ses-2kHz-sine-stimulation-3-5V_image.nwb: OK
+2026-12-17 13:41:11,583 [    INFO] [108/178] sub-7-1/sub-7-1_ses-2kHz-sine-stimulation-5V_obj-6nmhen_image.nwb: OK
+2026-12-17 13:41:11,888 [    INFO] [109/178] sub-7-1/sub-7-1_ses-2kHz-sine-stimulation-6-5V_image.nwb: OK
+2026-12-17 13:41:12,014 [    INFO] [110/178] sub-7-1/sub-7-1_ses-2kHz-sine-stimulation-5V_obj-1sul2so_image.nwb: OK
+2026-12-17 13:41:12,651 [    INFO] [111/178] sub-7-1/sub-7-1_ses-2kHz-sine-stimulation-5-5V_image.nwb: OK
+2026-12-17 13:41:12,823 [    INFO] [112/178] sub-7-1/sub-7-1_ses-2kHz-sine-stimulation-4V_image.nwb: OK
+2026-12-17 13:41:12,989 [    INFO] [113/178] sub-7-1/sub-7-1_ses-2kHz-spindle-stimulation-5-5V_image.nwb: OK
+2026-12-17 13:41:13,309 [    INFO] [114/178] sub-7-1/sub-7-1_ses-2kHz-sine-stimulation-7V_image.nwb: OK
+2026-12-17 13:41:14,538 [    INFO] [115/178] sub-7-1/sub-7-1_ses-2kHz-sine-stimulation-4-5V_obj-k2elzr_image.nwb: OK
+2026-12-17 13:41:14,824 [    INFO] [116/178] sub-7-1/sub-7-1_ses-2kHz-sine-stimulation-7-5V_image.nwb: OK
+2026-12-17 13:41:15,233 [    INFO] [117/178] sub-7-1/sub-7-1_ses-2kHz-spindle-stimulation-4-5V_image.nwb: OK
+2026-12-17 13:41:15,352 [    INFO] [118/178] sub-7-1/sub-7-1_ses-2kHz-sine-stimulation-8V_image.nwb: OK
+2026-12-17 13:41:15,926 [    INFO] [119/178] sub-6-1/sub-6-1_ses-2kHz-spindle-stimulation-5V_image.nwb: OK
+2026-12-17 13:41:16,107 [    INFO] [120/178] sub-6-1/sub-6-1_ses-20Hz-sine-stimulation-4-5V_image.nwb: OK
+2026-12-17 13:41:16,315 [    INFO] [121/178] sub-6-1/sub-6-1_ses-20Hz-sine-stimulation-4V_image.nwb: OK
+2026-12-17 13:41:16,557 [    INFO] [122/178] sub-6-1/sub-6-1_ses-2kHz-sine-stimulation-3-5V_image.nwb: OK
+2026-12-17 13:41:17,707 [    INFO] [123/178] sub-6-1/sub-6-1_ses-20Hz-sine-stimulation-5V_image.nwb: OK
+2026-12-17 13:41:18,016 [    INFO] [124/178] sub-6-1/sub-6-1_ses-2kHz-spindle-stimulation-4-5V_image.nwb: OK
+2026-12-17 13:41:18,561 [    INFO] [125/178] sub-6-1/sub-6-1_ses-2kHz-spindle-stimulation-4-3V_obj-4a6j7n_image.nwb: OK
+2026-12-17 13:41:18,814 [    INFO] [126/178] sub-6-1/sub-6-1_ses-2kHz-sine-stimulation-5V_image.nwb: OK
+2026-12-17 13:41:19,139 [    INFO] [127/178] sub-6-1/sub-6-1_ses-2kHz-sine-stimulation-4-5V_image.nwb: OK
+2026-12-17 13:41:19,221 [    INFO] [128/178] sub-6-1/sub-6-1_ses-20Hz-sine-stimulation-4-3V_image.nwb: OK
+2026-12-17 13:41:19,474 [    INFO] [129/178] sub-6-1/sub-6-1_ses-2kHz-sine-stimulation-4V_image.nwb: OK
+2026-12-17 13:41:20,038 [    INFO] [130/178] sub-6-1/sub-6-1_ses-2kHz-spindle-stimulation-4-3V_obj-1txwmou_image.nwb: OK
+2026-12-17 13:41:21,091 [    INFO] [131/178] sub-6-1/sub-6-1_ses-2kHz-spindle-stimulation-4V_obj-146n561_image.nwb: OK
+2026-12-17 13:41:21,427 [    INFO] [132/178] sub-6-1/sub-6-1_ses-2kHz-spindle-stimulation-4V_obj-1gkr3pz_image.nwb: OK
+2026-12-17 13:41:21,666 [    INFO] [133/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-15V_image.nwb: OK
+2026-12-17 13:41:21,835 [    INFO] [134/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-13V_image.nwb: OK
+2026-12-17 13:41:22,596 [    INFO] [135/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-5V_image.nwb: OK
+2026-12-17 13:41:22,767 [    INFO] [136/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-18V_image.nwb: OK
+2026-12-17 13:41:22,888 [    INFO] [137/178] sub-11-1/sub-11-1_ses-2kHz-sine-stimulation-18V_obj-1hgzzz3_image.nwb: OK
+2026-12-17 13:41:23,253 [    INFO] [138/178] sub-11-1/sub-11-1_ses-2kHz-sine-stimulation-4V_image.nwb: OK
+2026-12-17 13:41:24,436 [    INFO] [139/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-16V_image.nwb: OK
+2026-12-17 13:41:24,687 [    INFO] [140/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-8V_image.nwb: OK
+2026-12-17 13:41:25,026 [    INFO] [141/178] sub-11-1/sub-11-1_ses-2kHz-sine-stimulation-18V_obj-utaqol_image.nwb: OK
+2026-12-17 13:41:25,286 [    INFO] [142/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-7V_image.nwb: OK
+2026-12-17 13:41:25,739 [    INFO] [143/178] sub-11-1/sub-11-1_ses-2kHz-sine-stimulation-18V_obj-3v2dh2_image.nwb: OK
+2026-12-17 13:41:26,321 [    INFO] [144/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-17V_image.nwb: OK
+2026-12-17 13:41:26,640 [    INFO] [145/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-3V_image.nwb: OK
+2026-12-17 13:41:26,662 [    INFO] [146/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-10V_image.nwb: OK
+2026-12-17 13:41:27,774 [    INFO] [147/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-9V_image.nwb: OK
+2026-12-17 13:41:27,989 [    INFO] [148/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-12V_image.nwb: OK
+2026-12-17 13:41:28,385 [    INFO] [149/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-14V_image.nwb: OK
+2026-12-17 13:41:28,694 [    INFO] [150/178] sub-11-1/sub-11-1_ses-2kHz-sine-stimulation-3V_image.nwb: OK
+2026-12-17 13:41:29,074 [    INFO] [151/178] sub-11-1/sub-11-1_ses-20kHz-sine-stimulation-11V_image.nwb: OK
+2026-12-17 13:41:29,523 [    INFO] [152/178] sub-4-1/sub-4-1_ses-20Hz-sine-stimulation-5V_obj-1imenhw_image.nwb: OK
+2026-12-17 13:41:30,091 [    INFO] [153/178] sub-4-1/sub-4-1_ses-20Hz-sine-stimulation-4-5V_image.nwb: OK
+2026-12-17 13:41:30,353 [    INFO] [154/178] sub-4-1/sub-4-1_ses-20Hz-sine-stimulation-6V_image.nwb: OK
+2026-12-17 13:41:31,026 [    INFO] [155/178] sub-4-1/sub-4-1_ses-20Hz-sine-stimulation-5V_obj-zun0ca_image.nwb: OK
+2026-12-17 13:41:31,552 [    INFO] [156/178] sub-13-1/sub-13-1_ses-2kHz-sine-stimulation-6V_image.nwb: OK
+2026-12-17 13:41:31,666 [    INFO] [157/178] sub-13-1/sub-13-1_ses-20kHz-sine-stimulation-14V_obj-dam6ed_image.nwb: OK
+2026-12-17 13:41:32,111 [    INFO] [158/178] sub-13-1/sub-13-1_ses-20kHz-sine-stimulation-8-5V_image.nwb: OK
+2026-12-17 13:41:32,688 [    INFO] [159/178] sub-13-1/sub-13-1_ses-20kHz-sine-stimulation-10V_image.nwb: OK
+2026-12-17 13:41:32,853 [    INFO] [160/178] sub-13-1/sub-13-1_ses-20kHz-sine-stimulation-11V_image.nwb: OK
+2026-12-17 13:41:33,462 [    INFO] [161/178] sub-13-1/sub-13-1_ses-20kHz-sine-stimulation-14V_obj-1vu22dl_image.nwb: OK
+2026-12-17 13:41:33,756 [    INFO] [162/178] sub-13-1/sub-13-1_ses-20kHz-sine-stimulation-13V_image.nwb: OK
+2026-12-17 13:41:34,261 [    INFO] [163/178] sub-13-1/sub-13-1_ses-20kHz-sine-stimulation-9V_image.nwb: OK
+2026-12-17 13:41:35,082 [    INFO] [164/178] sub-13-1/sub-13-1_ses-2kHz-sine-stimulation-5V_obj-qdnsvk_image.nwb: OK
+2026-12-17 13:41:35,247 [    INFO] [165/178] sub-13-1/sub-13-1_ses-2kHz-sine-stimulation-5V_obj-z5exph_image.nwb: OK
+2026-12-17 13:41:35,339 [    INFO] [166/178] sub-13-1/sub-13-1_ses-2kHz-sine-stimulation-4V_image.nwb: OK
+2026-12-17 13:41:35,868 [    INFO] [167/178] sub-13-1/sub-13-1_ses-20kHz-sine-stimulation-12V_image.nwb: OK
+2026-12-17 13:41:36,247 [    INFO] [168/178] sub-13-1/sub-13-1_ses-20kHz-sine-stimulation-8V_image.nwb: OK
+2026-12-17 13:41:36,682 [    INFO] [169/178] sub-9-1/sub-9-1_ses-2kHz-spindle-stimulation-6V_image.nwb: OK
+2026-12-17 13:41:37,131 [    INFO] [170/178] sub-9-1/sub-9-1_ses-2kHz-sine-stimulation-6V_obj-1fb7saj_image.nwb: OK
+2026-12-17 13:41:37,820 [    INFO] [171/178] sub-9-1/sub-9-1_ses-2kHz-sine-stimulation-5V_image.nwb: OK
+2026-12-17 13:41:38,370 [    INFO] [172/178] sub-9-1/sub-9-1_ses-2kHz-sine-stimulation-4-5V_image.nwb: OK
+2026-12-17 13:41:38,537 [    INFO] [173/178] sub-9-1/sub-9-1_ses-2kHz-spindle-stimulation-5V_image.nwb: OK
+2026-12-17 13:41:38,781 [    INFO] [174/178] sub-9-1/sub-9-1_ses-2kHz-sine-stimulation-6V_obj-1aocv67_image.nwb: OK
+2026-12-17 13:41:39,012 [    INFO] [175/178] sub-9-1/sub-9-1_ses-2kHz-sine-stimulation-7V_image.nwb: OK
+2026-12-17 13:41:39,453 [    INFO] [176/178] sub-9-1/sub-9-1_ses-2kHz-sine-stimulation-6-5V_image.nwb: OK
+2026-12-17 13:41:39,878 [    INFO] [177/178] sub-9-1/sub-9-1_ses-2kHz-sine-stimulation-4V_image.nwb: OK
+2026-12-17 13:41:40,277 [    INFO] [178/178] sub-9-1/sub-9-1_ses-2kHz-sine-stimulation-7-5V_image.nwb: OK
+2026-12-17 13:41:41,501 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 178
+By severity:
+  INFO: 178
+By validator:
+  dandi: 178
+By standard:
+  DANDI-LAYOUT: 178
+2026-12-17 13:41:41,501 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.40.10Z-4547.log
+2026-12-17 13:41:42,380 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.41.42Z-44061.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
